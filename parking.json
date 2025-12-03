@@ -1,0 +1,78 @@
+[
+  { "id": "GAR1", "name": "Garage 1", "lat": 26.37217880194806, "lon": -80.10607118818324, "capacity": 900, "available": 15,  "permitColor": "Blue" },
+  { "id": "GAR2", "name": "Garage 2", "lat": 26.368822336550025, "lon": -80.09954330454774, "capacity": 800, "available": 0,   "permitColor": "Blue" },
+  { "id": "GAR3", "name": "Garage 3", "lat": 26.375280786793862, "lon": -80.10405137774626, "capacity": 750, "available": 400, "permitColor": "Blue" },
+
+  { "id": "LOT1_BLUE", "name": "Lot 1 (Blue)", "lat": 26.370398995466832, "lon": -80.09907411686144, "capacity": 160, "available": 12, "permitColor": "Blue" },
+  { "id": "LOT1_RED",  "name": "Lot 1 (Red)",  "lat": 26.37121156066433,  "lon": -80.0994449360699,  "capacity": 130, "available": 4,  "permitColor": "Red" },
+
+  { "id": "LOT2_BLUE", "name": "Lot 2 (Blue)", "lat": 26.373524351810804, "lon": -80.0993749973202,  "capacity": 170, "available": 30, "permitColor": "Blue" },
+  { "id": "LOT2_RED",  "name": "Lot 2 (Red)",  "lat": 26.372974231117567, "lon": -80.09968533705427, "capacity": 130, "available": 0,  "permitColor": "Red" },
+
+  { "id": "LOT4_BLUE", "name": "Lot 4 (Blue)", "lat": 26.374116131040257, "lon": -80.09920885928433, "capacity": 150, "available": 90, "permitColor": "Blue" },
+  { "id": "LOT4_RED",  "name": "Lot 4 (Red)",  "lat": 26.374125669393496, "lon": -80.10094424259623, "capacity": 160, "available": 18, "permitColor": "Red" },
+
+  { "id": "LOT5_ALL", "name": "Lot 5", "lat": 26.379923841197368, "lon": -80.10163611108497, "capacity": 220, "available": 10, "permitColor": "All" },
+
+  { "id": "LOT6_BLUE", "name": "Lot 6 (Blue)", "lat": 26.37401602992924, "lon": -80.1041718415158, "capacity": 140, "available": 60, "permitColor": "Blue" },
+
+  { "id": "LOT7_BLUE", "name": "Lot 7 (Blue)", "lat": 26.373975717615025, "lon": -80.10604291554728, "capacity": 180, "available": 8,  "permitColor": "Blue" },
+  { "id": "LOT7_RED",  "name": "Lot 7 (Red)",  "lat": 26.37406977965962,  "lon": -80.10511300300257, "capacity": 130, "available": 30, "permitColor": "Red" },
+
+  { "id": "LOT8_RED", "name": "Lot 8 (Red)", "lat": 26.37327960377037, "lon": -80.10676385250713, "capacity": 200, "available": 150, "permitColor": "Red" },
+
+  { "id": "LOT10_BLUE", "name": "Lot 10 (Blue)", "lat": 26.37247223729189, "lon": -80.10829650598033, "capacity": 190, "available": 5,  "permitColor": "Blue" },
+
+  { "id": "LOT12_BLUE", "name": "Lot 12 (Blue)", "lat": 26.37381794655472, "lon": -80.11068857067183, "capacity": 220, "available": 40, "permitColor": "Blue" },
+
+  { "id": "LOT13_ALL", "name": "Lot 13", "lat": 26.372930984792163, "lon": -80.11149719906305, "capacity": 260, "available": 200, "permitColor": "All" },
+  { "id": "LOT14_ALL", "name": "Lot 14", "lat": 26.37222682709473, "lon": -80.11029559238824, "capacity": 210, "available": 0,   "permitColor": "All" },
+
+  { "id": "LOT15_BLUE", "name": "Lot 15 (Blue)", "lat": 26.370794440367817, "lon": -80.10854592588173, "capacity": 170, "available": 90, "permitColor": "Blue" },
+  { "id": "LOT15_RED",  "name": "Lot 15 (Red)",  "lat": 26.371227630832188, "lon": -80.10905532251405, "capacity": 130, "available": 2,  "permitColor": "Red" },
+
+  { "id": "LOT16_BLUE", "name": "Lot 16 (Blue)", "lat": 26.369290251968074, "lon": -80.10654678611743, "capacity": 160, "available": 140, "permitColor": "Blue" },
+  { "id": "LOT16_RED",  "name": "Lot 16 (Red)",  "lat": 26.368536688108453, "lon": -80.10651484654727, "capacity": 140, "available": 12,  "permitColor": "Red" },
+
+  { "id": "LOT17_BLUE", "name": "Lot 17 (Blue)", "lat": 26.36765249733737, "lon": -80.10678752901595, "capacity": 140, "available": 0,  "permitColor": "Blue" },
+
+  { "id": "LOT19_BLUE", "name": "Lot 19 (Blue)", "lat": 26.371362000992033, "lon": -80.10425172258148, "capacity": 45, "available": 5,  "permitColor": "Blue" },
+  { "id": "LOT20_RED",  "name": "Lot 20 (Red)",  "lat": 26.371119788872427, "lon": -80.10486688456817, "capacity": 45, "available": 0,  "permitColor": "Red" },
+
+  { "id": "LOT21_GREEN", "name": "Lot 21 (Green)", "lat": 26.367666985318507, "lon": -80.10484540871282, "capacity": 150, "available": 110, "permitColor": "Green" },
+  { "id": "LOT22_GREEN", "name": "Lot 22 (Green)", "lat": 26.36762084975375,  "lon": -80.10297318777478, "capacity": 140, "available": 20,  "permitColor": "Green" },
+
+  { "id": "LOT23_GREEN", "name": "Lot 23 (Green)", "lat": 26.36702782691675, "lon": -80.1019762635875, "capacity": 150, "available": 8,  "permitColor": "Green" },
+  { "id": "LOT23_RED",   "name": "Lot 23 (Red)",   "lat": 26.367603025834473, "lon": -80.10138777460487, "capacity": 40, "available": 10, "permitColor": "Red" },
+
+  { "id": "LOT24_GREEN", "name": "Lot 24 (Green)", "lat": 26.36662372663593, "lon": -80.10069877788641, "capacity": 120, "available": 0,  "permitColor": "Green" },
+
+  { "id": "LOT25_BLUE", "name": "Lot 25 (Blue)", "lat": 26.36875508251397, "lon": -80.09900963734982, "capacity": 80, "available": 30, "permitColor": "Blue" },
+
+  { "id": "LOT26N_RED", "name": "Lot 26N (Red)", "lat": 26.375409341665033, "lon": -80.09634155414093, "capacity": 140, "available": 100, "permitColor": "Red" },
+  { "id": "LOT27_BLUE", "name": "Lot 27 (Blue)", "lat": 26.370598416941085, "lon": -80.0983754305363,  "capacity": 160, "available": 40,  "permitColor": "Blue" },
+
+  { "id": "LOT28_ALL", "name": "Lot 28", "lat": 26.368720147533683, "lon": -80.09807071845742, "capacity": 180, "available": 0,  "permitColor": "All" },
+
+  { "id": "LOT30_ALL", "name": "Lot 30", "lat": 26.376367413301935, "lon": -80.09591798398353, "capacity": 40,  "available": 5,  "permitColor": "All" },
+  { "id": "LOT31_ALL", "name": "Lot 31", "lat": 26.376849089770595, "lon": -80.09613091445122, "capacity": 120, "available": 60, "permitColor": "All" },
+
+  { "id": "LOT32_ALL", "name": "Lot 32", "lat": 26.37676345114457,  "lon": -80.09689291684485, "capacity": 25, "available": 3,  "permitColor": "All" },
+  { "id": "LOT33_ALL", "name": "Lot 33", "lat": 26.376515411781277, "lon": -80.09738377396322, "capacity": 25, "available": 0,  "permitColor": "All" },
+
+  { "id": "LOT34_ALL", "name": "Lot 34", "lat": 26.374981003406237, "lon": -80.09693694454987, "capacity": 80, "available": 50, "permitColor": "All" },
+  { "id": "LOT35_ALL", "name": "Lot 35", "lat": 26.375047259113984, "lon": -80.09780326163262, "capacity": 80, "available": 12, "permitColor": "All" },
+  { "id": "LOT36_ALL", "name": "Lot 36", "lat": 26.375536876629035, "lon": -80.09958765930409, "capacity": 90, "available": 70, "permitColor": "All" },
+
+  { "id": "LOT45_RED", "name": "Lot 45 (Red)", "lat": 26.37788761154337,  "lon": -80.09764674610517, "capacity": 40, "available": 0,  "permitColor": "Red" },
+  { "id": "LOT46_RED", "name": "Lot 46 (Red)", "lat": 26.378760161719523, "lon": -80.09732507161787, "capacity": 30, "available": 5,  "permitColor": "Red" },
+
+  { "id": "LOT49_RED", "name": "Lot 49 (Red)", "lat": 26.372482449429175, "lon": -80.10684416054838, "capacity": 20, "available": 0,  "permitColor": "Red" },
+
+  { "id": "LOT60_GREEN", "name": "Lot 60 (Green)", "lat": 26.368500354550182, "lon": -80.09627599724858, "capacity": 320, "available": 260, "permitColor": "Green" },
+  { "id": "LOT92_GREEN", "name": "Lot 92 (Green)", "lat": 26.366899337044998, "lon": -80.1039003708411,  "capacity": 280, "available": 40,  "permitColor": "Green" },
+
+  { "id": "LOT96N_BLUE", "name": "Lot 96N (Blue)", "lat": 26.373511199038813, "lon": -80.09821698696227, "capacity": 80, "available": 15, "permitColor": "Blue" },
+
+  { "id": "LOT102_GREEN", "name": "Lot 102 (Green)", "lat": 26.36734841473126, "lon": -80.099358736299, "capacity": 20, "available": 6, "permitColor": "Green" }
+]
